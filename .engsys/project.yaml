@@ -1,13 +1,3 @@
-system:
-  profile: 'baseline'
-
-project:
-  name: 'gait-insight'
-  source-of-truth:
-    backend: 'backend/app/'
-    frontend: 'frontend/src/'
-    content: 'backend/data/'
-
 commands:
   verify: 'sh scripts/verify.sh'
 
@@ -36,8 +26,6 @@ vcs:
     target: 'main'
 
 documentation:
-  architecture: 'docs/architecture/README.md'
-  generated: []
   authoring:
     assign:
       - path: 'README.md'
@@ -70,22 +58,3 @@ documentation:
       - 'docs/gait-insight-service-review-v0.5.html'
       - 'frontend'
       - 'backend'
-  review:
-    scopes:
-      - 'README.md'
-      - 'README.ko.md'
-      - 'docs/adr'
-      - 'docs/architecture'
-      - 'docs/design'
-      - 'docs/briefs'
-      - 'docs/prototype'
-      - 'docs/references'
-      - 'docs/runbook'
-      - 'docs/mockup/README.md'
-  lifecycle:
-    design:
-      path: 'docs/design'
-      frozen-status: ['implemented']
-    adr:
-      path: 'docs/adr'
-      frozen-status: ['accepted']
