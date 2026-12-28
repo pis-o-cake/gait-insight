@@ -1,6 +1,6 @@
 #!/bin/sh
-# 프로젝트 native 검증 진입점. engsys verify 가 이 스크립트를 부른 뒤
-# 문서 구조 검사와 편집 검토 검사를 이어서 실행한다.
+# 프로젝트 native 검증 진입점. engsys verify 가 계약과 문서 구조를 검사한 뒤
+# 이 스크립트를 부른다.
 #
 # backend 테스트는 Postgres 가 필요하다. compose 의 db 컨테이너를 쓰며,
 # 없으면 건너뛰지 않고 실패한다(설계 0001 검증 절).

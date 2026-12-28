@@ -88,7 +88,7 @@ flowchart LR
 
 - `backend/tests/`: compose의 Postgres에 `gait_insight_test` DB를 만들고 fixture가 `alembic upgrade head` + seed를 실행한다. 가입→로그인→`/api/record` 접근, 미로그인 401, 잘못된 비밀번호 401 검증. 합성 신호(목업 §5 생성기 이식)로 M01~M04 기대값 검증, 짧은 기록·접촉 없음·길이 불일치·활성 규칙 세트 없음 예외 검증, 분석 결과 캐시 적중 검증.
 - `frontend`: 데이터 창구 목업 모드로 화면 3개 렌더 테스트. 1280px·390px 스냅샷.
-- `scripts/verify.sh`가 둘을 순서대로 실행하고 `engsys verify`가 문서 검사를 이어 돈다. DB가 없으면 backend 테스트는 실패로 끝내며 건너뛰지 않는다.
+- `engsys verify`가 문서 검사를 마친 뒤 `scripts/verify.sh`를 부르고, 이 스크립트가 둘을 순서대로 실행한다. DB가 없으면 backend 테스트는 실패로 끝내며 건너뛰지 않는다.
 
 ### 구현 순서
 
