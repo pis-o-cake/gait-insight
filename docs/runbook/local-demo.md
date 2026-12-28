@@ -33,11 +33,11 @@ last-reviewed: 2026-09-21
    lsof -nP -iTCP:8000 -sTCP:LISTEN
    ```
 
-3. 예시 기록 parquet이 있는지 본다. 없으면 만든다.
+3. 예시 기록 parquet이 있는지 본다. 없으면 만든다. 서버는 `backend/data`를 읽기 전용으로 쓰므로 이 명령에서만 기록 폴더를 쓰기 가능으로 연결한다.
 
    ```sh
    ls backend/data/records/
-   docker compose run --rm --no-deps app python tools/make_records.py
+   docker compose run --rm --no-deps -v ./backend/data/records:/app/data/records app python tools/make_records.py
    ```
 
 ## 절차
